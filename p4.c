@@ -1,3 +1,12 @@
+
+/*Name = HETKUMAR MAHESHBHAI PATEL; 
+  Class = F;
+  Division = F2;
+  Roll No = 110
+*/
+
+// this program made by het patel
+
 /*wap which prepare calculator using switch case.*/
 #include<stdio.h>
 int main()
