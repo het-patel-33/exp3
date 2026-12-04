@@ -1,3 +1,11 @@
+
+/*Name = HETKUMAR MAHESHBHAI PATEL; 
+  Class = F;
+  Division = F2;
+  Roll No = 110
+*/
+
+// this program made by het patel
 /*w.a.p that will display grade of student according to his/her marks using if else ladder
 marks>80=A
 marks between 35 to 40=B
